@@ -1,0 +1,12 @@
+{
+  "settings": {
+    "performanceMode": "lowResmon",
+    "radarStyle": "rounded",
+    "speedMeasurement": "kph",
+    "distanceMeasurement": "meters",
+    "showMinimapOnFoot": false,
+    "compassFollowCamera": true,
+    "autoCancelIndicators": true
+  },
+  "layout": {}
+}
